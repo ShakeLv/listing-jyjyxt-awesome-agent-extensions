@@ -13,7 +13,7 @@
 | 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
 | --- | --- | --- | --- | --- | --- |
 | **[Claude Command Suite](https://github.com/qdhenry/Claude-Command-Suite)** | 面向 Claude Code 的专业斜杠命令套件，提供 200+ 分命名空间命令，并附带用于审查、测试与发布流程的 Skills 和子代理。 | `Claude Code` | `./install.sh` | — | ⭐ 1.4k<br><sub>2026-03-01</sub> |
-| **[Cursor Commands](https://github.com/hamzafer/cursor-commands)** | 精选的 Cursor 斜杠命令合集，以 Markdown 存放于 .cursor/commands/，并提供 Claude Code 版本。 | `Cursor` `Claude Code` | `slash-commands` `cursor` `prompts` | — | ⭐ 676<br><sub>2026-11-22</sub> |
+| **[Cursor Commands](https://github.com/hamzafer/cursor-commands)** | 精选的 Cursor 斜杠命令合集，以 Markdown 存放于 .cursor/commands/，并提供 Claude Code 版本。 | `Cursor` `Claude Code` | `slash-commands` `cursor` `prompts` | — | ⭐ 675<br><sub>2026-11-22</sub> |
 | **[Gemini CLI Custom Commands](https://github.com/palladius/gemini-cli-custom-commands)** | 社区维护的 Gemini CLI 与 Antigravity 命令与技能包，已收录于官方 Gemini CLI Extensions 目录，覆盖 Git、GitHub、GCP 与日常开发流程。 | `Gemini CLI` `Antigravity` | `gemini extensions install https://github.com/palladius/gemini-cli-custom-commands` | — | ⭐ 45<br><sub>2026-12-14</sub> |
 
 ## 云与运维
